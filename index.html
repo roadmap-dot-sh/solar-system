@@ -131,6 +131,8 @@ canvas {
 //      3d animation
 //      3d navigation
 
+const MEDIA_PREFIX = 'https://brynmtchll.github.io/codepen-assets/solar-system/';
+   
 let renderer,
     scene,
     camera,
@@ -147,7 +149,7 @@ let renderer,
     metadata = {
         urls: {
             sun: {
-                surfaceMaterial: MEDIA_PREFIX + 'sun.jpeg',
+                surfaceMaterial: MEDIA_PREFIX.concat('sun.jpeg'),
                 atmosphereMaterial: 'sunAtmosphereMaterial.png'
             }
         }
@@ -166,13 +168,8 @@ const planets = {
     "neptune": {radius: 4, orbitRadius: 180, speed: 0.2, rotationSpeed: 0.01}
 }
 
-const MEDIA_PREFIX = 'https://brynmtchll.github.io/codepen-assets/solar-system/';
-
-
-
 init();
 animate();
-
 
 function init() {
     scene = new THREE.Scene();
